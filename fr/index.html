@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=12">
+  <link rel="stylesheet" href="../assets/style.css?v=13">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -100,6 +100,26 @@
         <p>C'est une façon concrète de continuer à pratiquer l'<strong>administration Linux, le réseau, les sauvegardes et la sécurisation</strong> sur une infrastructure dont je suis entièrement responsable. La connexion internet du lieu où se trouve le serveur a coupé plusieurs fois pendant l'installation : une bonne leçon sur la préparation des interventions à distance.</p>
       </details>
       <ul class="tags"><li>Linux (Debian)</li><li>Docker</li><li>Réseau</li><li>VPN</li><li>Auto-hébergement</li></ul>
+    </article>
+
+    <article class="card">
+      <div class="label"><span class="pill">Depuis 2026</span><span>Projets personnels</span></div>
+      <h4>Des outils sur mesure créés avec un agent IA</h4>
+      <p class="summary">Des outils sur mesure pour mon quotidien, créés avec Claude Code, un agent IA qui écrit et exécute du code sur mon ordinateur. Je décide quoi construire, je le guide étape par étape, puis je relis et teste le résultat.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Travailler ainsi ressemble beaucoup à piloter un projet avec un développeur très rapide. J'écris le <strong>cahier des charges</strong>, je découpe le travail en <strong>phases que je valide une par une</strong>, je vérifie chaque changement avant qu'il ne touche à quelque chose d'irréversible (sauvegardes d'abord), et je tiens une <strong>documentation</strong> pour pouvoir reprendre un projet des semaines plus tard. Quelques résultats :</p>
+        <ul class="points">
+          <li><strong>Application de finances personnelles</strong> : elle suit mes dépenses sur mes comptes bancaires au Brésil et en France, ainsi que mes investissements sur les bourses brésilienne et française. Elle est construite avec des requêtes dans <strong>Google Sheets</strong> et publiée sous forme de lien, qui fonctionne comme un site sur l'ordinateur et comme une application sur mon téléphone. Contrairement à une application générique, elle colle exactement à ma vie entre deux pays.</li>
+          <li><strong>Personnalisation de ma liseuse Kindle</strong> : je l'ai jailbreakée et j'ai remplacé son interface par le lecteur open source <strong>KOReader</strong>. Elle a maintenant un écran d'accueil personnalisé (Lua), règle son fuseau horaire toute seule, et un script nocturne ajoute les livres que je termine à mon <a href="https://daniel-cury.github.io/bibliotecury/" target="_blank" rel="noopener">site de lectures</a>.</li>
+          <li><strong>Serveur maison</strong> (ci-dessus) : installation, VPN et dépannage. Un exemple : Jellyfin plantait sans cesse parce qu'une bibliothèque utilisait des instructions processeur (SSE4.1) que le vieux CPU n'a pas ; je l'ai remplacée par une version compatible.</li>
+          <li><strong>Simulateur d'appareil photo</strong> : un modèle 3D de mon Fujifilm X-E1 dans le navigateur (<strong>three.js</strong>). On peut essayer chaque réglage et voir son effet sur une scène de rue simulée, ce qui m'a aidé à apprendre la photo pour mes voyages.</li>
+          <li><strong>Widget de bureau</strong> : une extension GNOME Shell (JavaScript) qui affiche ma liste de tâches Habitica sur mon bureau Linux grâce à son API.</li>
+        </ul>
+        <p>Principale leçon : l'agent est rapide, mais le résultat ne vaut que ce que valent les consignes et les vérifications. Savoir quoi demander, et vérifier avant de faire confiance, compte plus qu'écrire chaque ligne moi-même.</p>
+      </details>
+      <ul class="tags"><li>Agents IA</li><li>Claude Code</li><li>Prompt engineering</li><li>Automatisation</li><li>Google Sheets</li><li>JavaScript</li></ul>
+      <div class="links"><a href="https://daniel-cury.github.io/fotografia/" target="_blank" rel="noopener">Essayer le simulateur →</a><a href="https://github.com/daniel-cury/bibliotecury/tree/main/kindle" target="_blank" rel="noopener">La config Kindle sur GitHub →</a></div>
     </article>
 
     <article class="card">

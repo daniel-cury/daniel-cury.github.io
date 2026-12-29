@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=12">
+  <link rel="stylesheet" href="assets/style.css?v=13">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -100,6 +100,26 @@
         <p>It's a hands-on way to keep practising <strong>Linux administration, networking, backups and security</strong> on infrastructure I am fully responsible for. The internet connection at the server's location dropped a few times during installation: a good lesson in planning changes on a remote machine.</p>
       </details>
       <ul class="tags"><li>Linux (Debian)</li><li>Docker</li><li>Networking</li><li>VPN</li><li>Self-hosting</li></ul>
+    </article>
+
+    <article class="card">
+      <div class="label"><span class="pill">Since 2026</span><span>Personal projects</span></div>
+      <h4>Building Made-to-Measure Tools with an AI Agent</h4>
+      <p class="summary">Tools made to measure for my own life, built with Claude Code, an AI agent that writes and runs code on my computer. I decide what to build, guide it step by step, then review and test the result.</p>
+      <details>
+        <summary>Read more</summary>
+        <p>Working this way feels a lot like managing a project with a very fast developer. I write the <strong>requirements</strong>, split the work into <strong>phases that I approve one at a time</strong>, check every change before it touches something that can't be undone (backups first), and keep <strong>documentation</strong> so I can pick a project up again weeks later. Some of what came out of it:</p>
+        <ul class="points">
+          <li><strong>Personal finance app</strong>: tracks my spending across my Brazilian and French bank accounts, and my investments on the Brazilian and French stock exchanges. It is built with queries in <strong>Google Sheets</strong> and published as a link that works as a website on my computer and as an app on my phone. Unlike a generic finance app, it fits exactly how I live between two countries.</li>
+          <li><strong>Kindle customisation</strong>: I jailbroke my e-reader and replaced its interface with the open-source reader <strong>KOReader</strong>. It now has a custom home screen (Lua), sets its time zone automatically, and a nightly script adds the books I finish to my <a href="https://daniel-cury.github.io/bibliotecury/" target="_blank" rel="noopener">reading site</a>.</li>
+          <li><strong>Home server</strong> (above): setup, VPNs and troubleshooting. One example: Jellyfin kept crashing because a library needed processor instructions (SSE4.1) that the old CPU doesn't have, so I swapped it for a compatible version.</li>
+          <li><strong>Interactive camera trainer</strong>: a 3D model of my Fujifilm X-E1 in the browser (<strong>three.js</strong>). You can try each control and see its effect on a simulated street scene, which helped me learn photography for my trips.</li>
+          <li><strong>Desktop widget</strong>: a GNOME Shell extension (JavaScript) that shows my Habitica to-do list on my Linux desktop through its API.</li>
+        </ul>
+        <p>The main lesson: the agent is fast, but the result is only as good as the instructions and the checks. Knowing what to ask for, and checking before trusting, matters more than writing every line myself.</p>
+      </details>
+      <ul class="tags"><li>AI agents</li><li>Claude Code</li><li>Prompt engineering</li><li>Automation</li><li>Google Sheets</li><li>JavaScript</li></ul>
+      <div class="links"><a href="https://daniel-cury.github.io/fotografia/" target="_blank" rel="noopener">Try the camera trainer →</a><a href="https://github.com/daniel-cury/bibliotecury/tree/main/kindle" target="_blank" rel="noopener">Kindle setup on GitHub →</a></div>
     </article>
 
     <article class="card">
